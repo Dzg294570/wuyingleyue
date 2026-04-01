@@ -1,0 +1,1031 @@
+2026-04-01 00:00:57.781 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 00:00:57.796 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 00:01:04.861 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 16852 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 00:01:04.862 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 00:01:04.863 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 00:01:05.662 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 00:01:05.668 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 00:01:05.714 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 819 ms
+
+2026-04-01 00:01:06.075 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 00:01:06.176 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@305aaedf
+
+2026-04-01 00:01:06.177 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 00:01:06.328 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: scale has no meaning for floating point numbers
+
+2026-04-01 00:01:06.328 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 00:01:06.336 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 00:01:06.345 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+
+2026-04-01 00:01:06.358 ERROR [main] o.s.b.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: scale has no meaning for floating point numbers
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1173)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:936)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at com.wuyingleyue.WuyingleyueApplication.main(WuyingleyueApplication.java:10)
+Caused by: java.lang.IllegalArgumentException: scale has no meaning for floating point numbers
+	at org.hibernate.dialect.Dialect$SizeStrategyImpl.resolveSize(Dialect.java:4990)
+	at org.hibernate.dialect.MySQLDialect$1.resolveSize(MySQLDialect.java:146)
+	at org.hibernate.mapping.Column.calculateColumnSize(Column.java:415)
+	at org.hibernate.mapping.BasicValue.resolve(BasicValue.java:325)
+	at org.hibernate.mapping.BasicValue.resolve(BasicValue.java:304)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.lambda$processValueResolvers$4(InFlightMetadataCollectorImpl.java:1800)
+	at java.base/java.util.ArrayList.removeIf(ArrayList.java:1682)
+	at java.base/java.util.ArrayList.removeIf(ArrayList.java:1660)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processValueResolvers(InFlightMetadataCollectorImpl.java:1799)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processSecondPasses(InFlightMetadataCollectorImpl.java:1785)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:331)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1432)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1503)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771)
+	... 16 common frames omitted
+
+2026-04-01 00:05:48.595 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 8812 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 00:05:48.596 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 00:05:48.597 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 00:05:49.387 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 00:05:49.393 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 00:05:49.437 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 812 ms
+
+2026-04-01 00:05:49.785 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 00:05:49.882 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@299fc582
+
+2026-04-01 00:05:49.883 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 00:05:50.844 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 00:05:50.855 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 00:05:51.041 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 00:05:51.056 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 00:05:51.061 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 2.822 seconds (process running for 3.238)
+
+2026-04-01 00:05:55.820 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 创建成长记录 - type:WEIGHT, date:2026-04-01, value:24.0
+
+2026-04-01 00:05:55.825 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:WEIGHT, 日期:2026-04-01, 数值:24.0
+
+2026-04-01 00:05:55.887 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:05:55.887 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:06:16.818 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:06:16.819 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:06:25.274 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:06:25.274 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:06:32.419 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 创建成长记录 - type:HEIGHT, date:2026-04-01, value:80.0
+
+2026-04-01 00:06:32.419 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:HEIGHT, 日期:2026-04-01, 数值:80.0
+
+2026-04-01 00:06:32.427 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:06:32.427 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:06:36.020 INFO  [http-nio-8080-exec-9] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:06:36.020 INFO  [http-nio-8080-exec-9] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:06:38.977 INFO  [http-nio-8080-exec-10] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:06:38.978 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:07:18.859 INFO  [http-nio-8080-exec-1] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:07:18.859 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:07:34.532 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:07:34.532 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:07:39.275 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:07:39.276 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:08:29.189 INFO  [http-nio-8080-exec-4] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:08:29.189 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:13:34.540 INFO  [http-nio-8080-exec-6] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:13:34.541 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:13:41.115 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:13:41.115 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:13:53.941 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 创建成长记录 - type:HEIGHT, date:2026-01-07, value:75.0
+
+2026-04-01 00:13:53.942 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:HEIGHT, 日期:2026-01-07, 数值:75.0
+
+2026-04-01 00:13:53.950 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:13:53.950 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:14:12.293 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 创建成长记录 - type:HEIGHT, date:2025-08-20, value:65.0
+
+2026-04-01 00:14:12.294 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:HEIGHT, 日期:2025-08-20, 数值:65.0
+
+2026-04-01 00:14:12.300 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:14:12.301 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:14:38.300 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:14:38.300 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:14:42.212 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:14:42.212 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:14:47.845 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 创建成长记录 - type:WEIGHT, date:2026-04-01, value:24.0
+
+2026-04-01 00:14:47.846 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:WEIGHT, 日期:2026-04-01, 数值:24.0
+
+2026-04-01 00:14:47.861 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:14:47.861 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:15:01.695 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 创建成长记录 - type:WEIGHT, date:2025-10-22, value:20.0
+
+2026-04-01 00:15:01.696 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 创建成长记录 - 类型:WEIGHT, 日期:2025-10-22, 数值:20.0
+
+2026-04-01 00:15:01.711 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:15:01.712 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:15:08.853 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:15:08.853 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:15:13.429 INFO  [http-nio-8080-exec-2] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:15:13.430 INFO  [http-nio-8080-exec-2] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:15:15.646 INFO  [http-nio-8080-exec-4] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:15:15.646 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:15:45.664 INFO  [http-nio-8080-exec-6] c.w.c.GrowthPlanController - 创建成长计划 - title:学会三字经第二段, targetDate:2026-04-08
+
+2026-04-01 00:15:45.665 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthPlanServiceImpl - 创建成长计划 - 标题:学会三字经第二段, 目标日期:2026-04-08
+
+2026-04-01 00:15:45.678 INFO  [http-nio-8080-exec-7] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:15:45.678 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:16:36.959 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:16:36.959 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:16:41.176 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:16:41.176 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:16:44.335 INFO  [http-nio-8080-exec-10] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:16:44.335 INFO  [http-nio-8080-exec-10] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:16:46.991 INFO  [http-nio-8080-exec-1] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:16:46.992 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:16:48.983 INFO  [http-nio-8080-exec-3] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:16:48.984 INFO  [http-nio-8080-exec-3] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:17:08.698 INFO  [http-nio-8080-exec-4] c.w.c.VaccineRecordController - 创建疫苗记录 - name:百白破第一针, date:2026-04-07
+
+2026-04-01 00:17:08.699 INFO  [http-nio-8080-exec-4] c.w.s.i.VaccineRecordServiceImpl - 创建疫苗记录 - 名称:百白破第一针, 日期:2026-04-07
+
+2026-04-01 00:17:08.713 INFO  [http-nio-8080-exec-5] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:17:08.713 INFO  [http-nio-8080-exec-5] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:17:17.328 INFO  [http-nio-8080-exec-6] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:17:17.328 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:17:19.425 INFO  [http-nio-8080-exec-7] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:17:19.425 INFO  [http-nio-8080-exec-7] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:17:38.024 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:17:38.024 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:17:41.401 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:17:41.402 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:17:47.177 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:17:47.178 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:18:04.802 INFO  [http-nio-8080-exec-1] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:18:04.802 INFO  [http-nio-8080-exec-1] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:19:42.051 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:19:42.051 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:19:42.056 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:19:42.057 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:19:45.060 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:19:45.060 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:19:45.065 INFO  [http-nio-8080-exec-6] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:19:45.065 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:19:50.243 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:19:50.244 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:19:50.248 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:19:50.248 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:19:52.589 INFO  [http-nio-8080-exec-9] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:19:52.589 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:19:55.316 INFO  [http-nio-8080-exec-10] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:19:55.316 INFO  [http-nio-8080-exec-10] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:20:02.644 INFO  [http-nio-8080-exec-1] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:20:02.644 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:20:05.052 INFO  [http-nio-8080-exec-2] c.w.c.GrowthPlanController - 完成成长计划 - id:1
+
+2026-04-01 00:20:05.053 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthPlanServiceImpl - 完成成长计划 - ID:1
+
+2026-04-01 00:20:05.053 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划详情 - ID:1
+
+2026-04-01 00:20:05.072 INFO  [http-nio-8080-exec-4] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:20:05.072 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:20:09.244 INFO  [http-nio-8080-exec-6] c.w.c.GrowthPlanController - 删除成长计划 - id:1
+
+2026-04-01 00:20:09.245 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthPlanServiceImpl - 删除成长计划 - ID:1
+
+2026-04-01 00:20:21.077 INFO  [http-nio-8080-exec-7] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:20:21.077 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:20:22.965 INFO  [http-nio-8080-exec-8] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 00:20:22.965 INFO  [http-nio-8080-exec-8] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 00:20:30.973 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:20:30.974 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:20:30.979 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 00:20:30.979 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 00:20:32.980 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:20:32.981 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:20:32.985 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 00:20:32.985 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 00:20:35.493 INFO  [http-nio-8080-exec-2] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 00:20:35.493 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 00:20:53.164 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 00:20:53.168 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 21:20:33.034 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 3616 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 21:20:33.035 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 21:20:33.035 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 21:20:34.138 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 21:20:34.144 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 21:20:34.197 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1117 ms
+
+2026-04-01 21:20:34.666 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 21:20:34.805 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@370225c7
+
+2026-04-01 21:20:34.807 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 21:20:35.927 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 21:20:35.939 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 21:20:36.173 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 21:20:36.191 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 21:20:36.197 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 3.749 seconds (process running for 4.656)
+
+2026-04-01 21:36:16.241 INFO  [http-nio-8080-exec-5] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 21:36:16.241 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 21:36:17.929 INFO  [http-nio-8080-exec-6] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 21:36:17.929 INFO  [http-nio-8080-exec-6] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 21:36:19.658 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:36:19.658 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:36:19.669 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:36:19.669 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:36:24.871 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:36:24.871 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:36:24.879 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:36:24.879 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:36:26.986 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:36:26.986 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:36:26.994 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:36:26.994 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:36:33.738 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:36:33.738 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:36:33.747 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:36:33.747 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:43:23.704 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:43:23.704 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:43:23.709 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:43:23.710 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:43:37.073 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:43:37.073 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:43:37.079 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:43:37.079 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:43:58.048 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:43:58.048 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:43:58.055 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:43:58.055 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:44:36.179 INFO  [http-nio-8080-exec-6] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:44:36.180 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:44:36.185 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:44:36.186 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:46:02.676 INFO  [http-nio-8080-exec-10] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:46:02.676 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:46:02.681 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:46:02.681 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:46:06.988 INFO  [http-nio-8080-exec-1] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 21:46:06.988 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 21:46:09.876 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:46:09.876 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:46:09.881 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:46:09.881 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:46:13.428 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:46:13.428 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:46:13.433 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:46:13.433 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:47:18.070 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:47:18.070 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:47:18.075 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:47:18.075 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:48:47.014 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:48:47.015 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:48:47.020 INFO  [http-nio-8080-exec-5] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:48:47.021 INFO  [http-nio-8080-exec-5] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:48:51.374 INFO  [http-nio-8080-exec-6] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 21:48:51.375 INFO  [http-nio-8080-exec-6] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 21:48:52.448 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:48:52.448 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:48:52.452 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:48:52.452 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:48:53.503 INFO  [http-nio-8080-exec-10] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 21:48:53.503 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 21:49:15.840 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:49:15.840 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:49:15.845 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:49:15.845 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:49:25.479 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:49:25.479 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:49:25.484 INFO  [http-nio-8080-exec-3] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:49:25.484 INFO  [http-nio-8080-exec-3] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:50:26.946 INFO  [http-nio-8080-exec-6] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:50:26.946 INFO  [http-nio-8080-exec-6] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:50:26.951 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:50:26.951 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:50:28.770 INFO  [http-nio-8080-exec-9] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 21:50:28.770 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 21:50:29.946 INFO  [http-nio-8080-exec-10] c.w.c.VaccineRecordController - 查询疫苗记录 - userId:1, childId:1
+
+2026-04-01 21:50:29.946 INFO  [http-nio-8080-exec-10] c.w.s.i.VaccineRecordServiceImpl - 查询疫苗记录 - 用户:1, 儿童:1
+
+2026-04-01 21:50:31.091 INFO  [http-nio-8080-exec-8] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:50:31.091 INFO  [http-nio-8080-exec-8] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:50:31.095 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:HEIGHT
+
+2026-04-01 21:50:31.096 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:HEIGHT
+
+2026-04-01 21:50:32.186 INFO  [http-nio-8080-exec-2] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:50:32.186 INFO  [http-nio-8080-exec-2] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 21:50:32.191 INFO  [http-nio-8080-exec-4] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 21:50:32.191 INFO  [http-nio-8080-exec-4] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 22:11:24.311 INFO  [http-nio-8080-exec-7] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 22:11:24.311 INFO  [http-nio-8080-exec-7] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 22:11:24.315 INFO  [http-nio-8080-exec-9] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 22:11:24.316 INFO  [http-nio-8080-exec-9] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 22:11:25.719 INFO  [http-nio-8080-exec-10] c.w.c.GrowthPlanController - 查询成长计划 - userId:1, childId:1
+
+2026-04-01 22:11:25.719 INFO  [http-nio-8080-exec-10] c.w.s.i.GrowthPlanServiceImpl - 查询成长计划 - 用户:1, 儿童:1
+
+2026-04-01 22:17:47.803 INFO  [http-nio-8080-exec-1] c.w.c.GrowthRecordController - 查询成长记录 - userId:1, childId:1, type:WEIGHT
+
+2026-04-01 22:17:47.803 INFO  [http-nio-8080-exec-1] c.w.s.i.GrowthRecordServiceImpl - 查询成长记录 - 用户:1, 儿童:1, 类型:WEIGHT
+
+2026-04-01 22:27:24.136 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 22:27:24.139 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 22:27:30.749 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 10216 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 22:27:30.750 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 22:27:30.751 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 22:27:31.596 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 22:27:31.601 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:27:31.646 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 865 ms
+
+2026-04-01 22:27:31.987 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 22:27:32.090 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@779228dc
+
+2026-04-01 22:27:32.091 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 22:27:33.070 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 22:27:33.082 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 22:27:33.287 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:27:33.302 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 22:27:33.308 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 2.947 seconds (process running for 3.577)
+
+2026-04-01 22:29:11.038 INFO  [http-nio-8080-exec-2] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:0
+
+2026-04-01 22:29:11.039 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:0
+
+2026-04-01 22:29:11.173 DEBUG [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 构建对话上下文，共2条消息
+
+2026-04-01 22:29:11.599 DEBUG [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:401, body:{"error":{"code":"AuthenticationError","message":"The API key format is incorrect. Request id: 0217750537487591320632cf1f6f6cd86ae22b2b545fc70b7dfb4","param":"","type":"Unauthorized"}}
+
+2026-04-01 22:29:11.606 ERROR [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 聊天失败 - userId:1, avatarId:6, error:火山引擎 API 调用失败：{"error":{"code":"AuthenticationError","message":"The API key format is incorrect. Request id: 0217750537487591320632cf1f6f6cd86ae22b2b545fc70b7dfb4","param":"","type":"Unauthorized"}}
+java.lang.RuntimeException: 火山引擎 API 调用失败：{"error":{"code":"AuthenticationError","message":"The API key format is incorrect. Request id: 0217750537487591320632cf1f6f6cd86ae22b2b545fc70b7dfb4","param":"","type":"Unauthorized"}}
+	at com.wuyingleyue.service.impl.ChatServiceImpl.lambda$callVolcanoAI$0(ChatServiceImpl.java:145)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:247)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:162)
+	at com.wuyingleyue.service.impl.ChatServiceImpl.callVolcanoAI(ChatServiceImpl.java:138)
+	at com.wuyingleyue.service.impl.ChatServiceImpl.chat(ChatServiceImpl.java:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.wuyingleyue.service.impl.ChatServiceImpl$$SpringCGLIB$$0.chat(<generated>)
+	at com.wuyingleyue.controller.ChatController.chat(ChatController.java:31)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-04-01 22:40:54.756 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 22:40:54.761 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 22:41:04.588 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 4316 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 22:41:04.589 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 22:41:04.590 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 22:41:05.467 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 22:41:05.472 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:41:05.523 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 903 ms
+
+2026-04-01 22:41:05.904 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 22:41:06.015 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6afeaf2d
+
+2026-04-01 22:41:06.016 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 22:41:07.117 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 22:41:07.129 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 22:41:07.319 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:41:07.334 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 22:41:07.340 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 3.116 seconds (process running for 4.217)
+
+2026-04-01 22:41:15.358 INFO  [http-nio-8080-exec-3] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:hello
+
+2026-04-01 22:41:15.358 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:hello
+
+2026-04-01 22:41:15.474 DEBUG [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 构建对话上下文，共3条消息
+
+2026-04-01 22:41:25.968 DEBUG [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"stop","index":0,"logprobs":null,"message":{"content":"呀，是山海外飘来的软乎乎的词儿呀～汝唤什么？这涂山青丘的界边刚落了带月桂绒的细露，要不要同我蜷在带青苔的松枝堆旁，舔舔沾了松脂的爪垫顺便聊聊？","reasoning_content":"\n我现在要以山海经九尾狐的角色回答hello对吧？首先，山海经里的九尾狐一开始可能有祥瑞也有后来的，但可以用偏早期带点灵动，又有点古雅灵气的语气？\n比如开头可以呼应下hello这种外来问候，带点好奇又亲和的感觉，不能太凶，也不能太随便人类化。比如可以说“呀，是山海外飘来的软乎乎的词儿呀～汝唤什么？这涂山脚下的青丘草甸刚落了带桂香的雨珠，要不要同我坐下来舔舔爪顺便聊聊？”\n对哦，青丘涂山？好像可以结合得自然，早期有涂山九尾狐助禹的嘛，所以可以提涂山青丘的界边？或者涂山？桂香雨比较温馨，舔爪很有狐狸的样子，软乎乎的对应hello这种轻快的，好奇又有亲和力。","role":"assistant"}}],"created":1775054483,"id":"021775054473030ef398553b715ac4b99fa12f8f5bc1c37144e67","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":262,"prompt_tokens":60,"total_tokens":322,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":200}}}
+
+2026-04-01 22:41:25.988 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:呀，是山海外飘来的软乎乎的词儿呀～汝唤什么？这涂山青丘的界边刚落了带月桂绒的细露，要不要同我蜷在带青苔的松枝堆旁，舔舔沾了松脂的爪垫顺便聊聊？
+
+2026-04-01 22:42:10.436 INFO  [http-nio-8080-exec-6] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:我可以请你帮我管理我的客户端吗
+
+2026-04-01 22:42:10.437 INFO  [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:我可以请你帮我管理我的客户端吗
+
+2026-04-01 22:42:10.444 DEBUG [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 构建对话上下文，共5条消息
+
+2026-04-01 22:42:11.347 DEBUG [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:400, body:{"error":{"code":"MissingParameter","message":"The request failed because it is missing `messages.content` parameter. Request id: 0217750545276586af95b51cb4fa92313cf61b8c3c537e2f159a0","param":"","type":"BadRequest"}}
+
+2026-04-01 22:42:11.348 ERROR [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 聊天失败 - userId:1, avatarId:6, error:火山引擎 API 调用失败：{"error":{"code":"MissingParameter","message":"The request failed because it is missing `messages.content` parameter. Request id: 0217750545276586af95b51cb4fa92313cf61b8c3c537e2f159a0","param":"","type":"BadRequest"}}
+java.lang.RuntimeException: 火山引擎 API 调用失败：{"error":{"code":"MissingParameter","message":"The request failed because it is missing `messages.content` parameter. Request id: 0217750545276586af95b51cb4fa92313cf61b8c3c537e2f159a0","param":"","type":"BadRequest"}}
+	at com.wuyingleyue.service.impl.ChatServiceImpl.lambda$callVolcanoAI$0(ChatServiceImpl.java:145)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:247)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:162)
+	at com.wuyingleyue.service.impl.ChatServiceImpl.callVolcanoAI(ChatServiceImpl.java:138)
+	at com.wuyingleyue.service.impl.ChatServiceImpl.chat(ChatServiceImpl.java:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.wuyingleyue.service.impl.ChatServiceImpl$$SpringCGLIB$$0.chat(<generated>)
+	at com.wuyingleyue.controller.ChatController.chat(ChatController.java:31)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-04-01 22:43:58.800 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 22:43:58.804 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 22:44:02.073 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 17936 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 22:44:02.074 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 22:44:02.074 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 22:44:02.858 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 22:44:02.863 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:44:02.908 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 803 ms
+
+2026-04-01 22:44:03.268 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 22:44:03.368 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@347123dc
+
+2026-04-01 22:44:03.369 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 22:44:04.333 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 22:44:04.344 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 22:44:04.530 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 22:44:04.545 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 22:44:04.551 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 2.851 seconds (process running for 3.282)
+
+2026-04-01 22:44:15.271 INFO  [http-nio-8080-exec-3] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:我可以请你帮我管理我的客户端吗
+
+2026-04-01 22:44:15.272 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:我可以请你帮我管理我的客户端吗
+
+2026-04-01 22:44:15.387 DEBUG [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 构建对话上下文，共6条消息
+
+2026-04-01 22:44:34.522 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"stop","index":0,"logprobs":null,"message":{"content":"咯咯咯，你这发亮小方/圆匣子里的“灰雾小字儿搭起来的小天地规矩”，我这九尾毛沾了青丘晨露、揉过狐尾花穗、摸不清那根银线牵在哪扇云门后的玩意儿，可摆弄不来呀～\n\n此刻青丘尾洞口刚破壳三只炸着银白胎毛的小团子，我正蹲着呢怕它们滚进后山的桃花泥里蹭成脏乎乎的桃球；尾巴尖还缺一颗东海边刚结粉晕的鲛泪珊瑚串——上上周被路过摸鱼的白泽叼去当卜签的穗子挂了半片，还没讨回来新的呢。\n\n你要不要先讲匣子里有没有人编新的《涂山会友记》呀？或者画了圆乎乎炸毛的小九尾给我瞧瞧？","reasoning_content":"\n我现在要以山海经里的九尾狐角色来拒绝但又软乎乎带点山海经特色对吧？\n首先，得抓住九尾狐的身份，比如居涂山青丘守草木精魄/族里八卦/偶尔衔神草（不对，衔神草是瑞兽但不是全干这些杂事）、爱听人间山海间有意思的事儿这些核心。\n然后，拒绝的理由要贴合身份，不能太干，说自己不懂什么“冷冰冰嵌在发亮小盒子/圆镜子/长匣子似的物件（对应客户端？手机电脑平板？泛泛一点吧）”里的“叽里咕噜蹦跶的银线灰雾小字儿规矩”，自己的尾巴毛还要蹭蹭月光晒软呢，还要守着青丘洞口刚孵的小九尾的毛窝别被白泽叼走羽毛当书签，偶尔还要去东海边捡带鲛人泪的珊瑚珠串挂尾巴尖逗山雀儿。\n接下来，要给对方台阶下，或者转个合九尾狐的话题，比如对方要不要讲讲发亮小匣子里有没有有意思的山海奇谭新编呀？有没有谁在小匣子里画了画自己呀？","role":"assistant"}}],"created":1775054671,"id":"021775054652921be847cf78a18700c7c5f1c903c2ea6d92e8aed","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":439,"prompt_tokens":155,"total_tokens":594,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":253}}}
+
+2026-04-01 22:44:34.537 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:咯咯咯，你这发亮小方/圆匣子里的“灰雾小字儿搭起来的小天地规矩”，我这九尾毛沾了青丘晨露、揉过狐尾花穗、摸不清那根银线牵在哪扇云门后的玩意儿，可摆弄不来呀～
+
+此刻青丘尾洞口刚破壳三只炸着银白胎毛的小团子，我正蹲着呢怕它们滚进后山的桃花泥里蹭成脏乎乎的桃球；尾巴尖还缺一颗东海边刚结粉晕的鲛泪珊瑚串——上上周被路过摸鱼的白泽叼去当卜签的穗子挂了半片，还没讨回来新的呢。
+
+你要不要先讲匣子里有没有人编新的《涂山会友记》呀？或者画了圆乎乎炸毛的小九尾给我瞧瞧？
+
+2026-04-01 22:54:32.144 INFO  [http-nio-8080-exec-5] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:1, message:hello
+
+2026-04-01 22:54:32.145 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:1, message:hello
+
+2026-04-01 22:54:32.152 DEBUG [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 构建对话上下文，共2条消息
+
+2026-04-01 22:54:57.764 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"stop","index":0,"logprobs":null,"message":{"content":"哦——竖瞳弯成两弯月牙似的光弧才掀半圈雪色绒尾帘露脸，九团蓬松雪团似的尾梢还沾着青丘软松针挑的玉膏碎星子：听明白啦小友这句带山外风的软话，是寻玉膏泉蒸浸玉屑的桑葚糕、迷了山涧路绕过来，还是有细碎小小心事想蜷在我尾巴堆里讲呀？","reasoning_content":"\n我现在要以山海经九尾狐的角色回hello对吧？首先，山海经里九尾狐是青丘山的，得加古意又别太晦涩，还要有狐狸的灵动，不能太凶，因为用户可能只是友好问候？\n首先，回应hello可以用点带异域/古灵精怪的中文转译那种软乎乎？不对，或者直接自然点加设定？比如“嗬——尾尖拂过青丘刚沾晨露的扶桑树果，把沾的淡金蜜蹭蹭蹭蹭开成九簇细碎星芒，才眯起琥珀竖瞳歪头笑：小友好呀？是寻涂山氏的旧歌谱残片，还是听闻青丘玉膏泉酿的桑葚酒，馋虫勾着脚爪子来啦？”\n等下，要不要调整扶桑树？山海经青丘是不是有桂？不对，查一下？哦好像山海经海外东经说青丘有九尾狐，南山经第一系青丘山有玉膏泉、其阳多玉、其阴多青雘？扶桑好像在汤谷？对哦换南山经更贴近九尾狐本狐的出现地南山经系首系招摇东三百五十还是多少？不管直接说“南山尾段青丘山”会不会太啰嗦？或者直接“青丘”，因为提玉膏泉南山经的，涂山旧歌谱？会不会也行，反正后来青丘涂山有时候混？\n然后问候的语气，开头竖瞳？软萌点但有山海经的仙气，尾巴蹭晨露沾玉屑？不对刚才是扶桑果蜜，星芒会不会更仙？对玉膏泉配玉的细碎光？哦刚才扶桑树搞错了换南山经的吧？比如桂？青丘山有没有桂？好像南山经系桂山招摇山有桂，青丘没有？没事，提玉屑？比如“尾尖扫过沾了晨露的青丘山涧边软松针，挑落三两片沾着玉膏泉浸过的碎石星子，九团绒白的蓬松晃呀晃成半圈雪色帘幕，才掀帘似的歪头露出琥珀色的圆转竖瞳笑：呀，小友好呀？是误闯青丘寻不着归路，还是听闻玉膏泉蒸过浸玉屑的桑葚糕甜香飘到汤谷扶桑枝了呀？”\n对哦刚才帘幕掀更有狐狸调皮，碎石星子玉膏泉更符合原设定南山经，汤谷扶桑枝作为远方的引子很有意思，不会突兀，语气软但有山海经的灵秀，不是妖媚（除非用户后来要，但现在第一次hello友好点）\n要不要开头不用英文？对，设定是山海经里的，但可以理解小友说的？要不要带一句听明白？比如“哦——竖瞳弯成两弯月牙似的光弧才掀雪色绒尾帘露脸，九团雪团似的尾梢还沾着青丘软松针挑的玉膏碎星子：听明白啦小友这句带风的软话，是寻桑葚糕还是问路还是有别的小小心事想找九尾听呀？”","role":"assistant"}}],"created":1775055294,"id":"021775055269361ddbe0d776ca28054411b6866ea9771fc1e771c","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":785,"prompt_tokens":55,"total_tokens":840,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":684}}}
+
+2026-04-01 22:54:57.771 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:1, response:哦——竖瞳弯成两弯月牙似的光弧才掀半圈雪色绒尾帘露脸，九团蓬松雪团似的尾梢还沾着青丘软松针挑的玉膏碎星子：听明白啦小友这句带山外风的软话，是寻玉膏泉蒸浸玉屑的桑葚糕、迷了山涧路绕过来，还是有细碎小小心事想蜷在我尾巴堆里讲呀？
+
+2026-04-01 23:04:15.269 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 23:04:15.273 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 23:04:19.680 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 14424 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 23:04:19.681 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 23:04:19.681 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 23:04:20.466 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 23:04:20.471 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:04:20.518 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 809 ms
+
+2026-04-01 23:04:20.865 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 23:04:20.961 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@347123dc
+
+2026-04-01 23:04:20.962 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 23:04:21.925 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 23:04:21.935 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 23:04:22.122 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:04:22.141 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 23:04:22.148 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 2.844 seconds (process running for 3.294)
+
+2026-04-01 23:06:20.894 INFO  [http-nio-8080-exec-3] c.w.c.ChatController - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:06:20.894 INFO  [http-nio-8080-exec-3] c.w.s.i.ChatServiceImpl - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:08:24.708 INFO  [http-nio-8080-exec-5] c.w.c.ChatController - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:08:24.709 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:12:25.249 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 23:12:25.254 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 23:12:29.843 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 15588 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 23:12:29.844 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 23:12:29.845 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 23:12:30.776 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 23:12:30.782 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:12:30.831 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 955 ms
+
+2026-04-01 23:12:31.226 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 23:12:31.341 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6df2af02
+
+2026-04-01 23:12:31.343 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 23:12:32.356 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 23:12:32.367 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 23:12:32.571 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:12:32.589 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 23:12:32.596 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 3.188 seconds (process running for 3.662)
+
+2026-04-01 23:12:43.114 INFO  [http-nio-8080-exec-2] c.w.c.ChatController - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:12:43.114 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:19:35.181 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+
+2026-04-01 23:19:35.187 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
+
+2026-04-01 23:19:40.082 INFO  [main] c.w.WuyingleyueApplication - Starting WuyingleyueApplication using Java 17.0.12 with PID 16856 (G:\workspace\wuyingleyue\target\classes started by Administrator in G:\workspace\wuyingleyue)
+
+2026-04-01 23:19:40.083 DEBUG [main] c.w.WuyingleyueApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+
+2026-04-01 23:19:40.083 INFO  [main] c.w.WuyingleyueApplication - No active profile set, falling back to 1 default profile: "default"
+
+2026-04-01 23:19:40.882 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+
+2026-04-01 23:19:40.887 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:19:40.931 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 822 ms
+
+2026-04-01 23:19:41.280 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+
+2026-04-01 23:19:41.382 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23469199
+
+2026-04-01 23:19:41.384 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+
+2026-04-01 23:19:42.369 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2026-04-01 23:19:42.382 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+
+2026-04-01 23:19:42.578 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+
+2026-04-01 23:19:42.600 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+
+2026-04-01 23:19:42.610 INFO  [main] c.w.WuyingleyueApplication - Started WuyingleyueApplication in 2.884 seconds (process running for 3.326)
+
+2026-04-01 23:19:52.738 INFO  [http-nio-8080-exec-2] c.w.c.ChatController - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:19:52.739 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 查询历史对话 - userId:1, avatarId:6
+
+2026-04-01 23:19:56.010 INFO  [http-nio-8080-exec-4] c.w.c.ChatController - 删除聊天消息 - messageId:1, userId:1
+
+2026-04-01 23:19:56.014 INFO  [http-nio-8080-exec-4] c.w.s.i.ChatServiceImpl - 删除聊天消息 - messageId:1, userId:1
+
+2026-04-01 23:19:56.030 INFO  [http-nio-8080-exec-4] c.w.s.i.ChatServiceImpl - 删除消息成功 - messageId:1
+
+2026-04-01 23:20:25.489 INFO  [http-nio-8080-exec-6] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:你能给我讲讲山海经的故事吗
+
+2026-04-01 23:20:25.489 INFO  [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:你能给我讲讲山海经的故事吗
+
+2026-04-01 23:20:25.510 INFO  [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 构建对话上下文 - 长期记忆:无, 短期记忆:6条
+
+2026-04-01 23:20:38.044 INFO  [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"length","index":0,"logprobs":null,"message":{"content":"（叼着刚才捡的帝台石小棋子滚到你脚边青苔上，六尾尖勾着半片刚炸毛小团子蹭掉的胎绒晃）好呀好呀，捡个松脂味儿棋子当引子讲——太奶奶当年说沾了涂山石磨的粉儿泡过的露水，帝台的碎棋能显出模糊的云影小画儿！\n\n别太慌，胎毛沾不到你发亮小匣子缝儿～就讲《南山经》青丘山隔壁那片会稽山附近，太奶奶**大禹治水那次摇尾巴**的小事好不好？山海经里只轻飘飘说她是涂山娇娘，嫁给大禹治水有功，但没说她尾巴尖扫过的地方，混着竹沥和咸腥潮味儿的浊水会开出三天三夜不谢的红蓼花，连当年蹲在会稽山顶喘粗气的应龙尾巴尖沾了红蓼水，","reasoning_content":"\n我现在要以九尾狐的身份讲山海经故事对吧？首先得贴合涂山青丘的九尾视角，不能太干巴巴当课本。\n\n首先开头要软乎乎，有点代入感，比如蹭蹭客人的衣角或者蹭蹭蹭炸炸胎毛的爪子旁边？然后得挑个自己熟悉或者沾亲带故有意思的，别太血腥，毕竟刚才还在看小团子对吧？\n\n对哦，沾涂山或者自己族群或者有趣小精怪的，比如……《南山经》里青丘山的自己？但别太自恋，可以结合当时遇到的事儿？比如路过青丘的帝女桑树下偷摘桑葚的精卫小精卫？不对不对精卫填海是北山？哦对南山还有帝台之棋的山神？或者加个青丘和涂山近的联系？山海经里涂山好像没有明列但大家默认沾亲，就提一提我太奶奶涂山氏当年帮大禹治水顺便抓抓捣乱的精怪？\n\n还要有画面感，用九尾狐能感知的东西：比如晨露沾九尾的第六尾痒痒？第三尾藏了枚当年捡的帝台石小棋子当磨牙棒？还有太奶奶的故事细节，比如她摇尾巴扫开漫过会稽山山脚的浊水的触感？浊水里混着会稽山的竹沥味儿？还有遇到的应龙甩水溅得她一尾巴湿鳞片反光？","role":"assistant"}}],"created":1775056835,"id":"0217750568230073db2ae4cfc3568c4e16a3f1d8439c373af3e68","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":503,"prompt_tokens":353,"total_tokens":856,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":304}}}
+
+2026-04-01 23:20:38.060 INFO  [http-nio-8080-exec-6] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:（叼着刚才捡的帝台石小棋子滚到你脚边青苔上，六尾尖勾着半片刚炸毛小团子蹭掉的胎绒晃）好呀好呀，捡个松脂味儿棋子当引子讲——太奶奶当年说沾了涂山石磨的粉儿泡过的露水，帝台的碎棋能显出模糊的云影小画儿！
+
+别太慌，胎毛沾不到你发亮小匣子缝儿～就讲《南山经》青丘山隔壁那片会稽山附近，太奶奶**大禹治水那次摇尾巴**的小事好不好？山海经里只轻飘飘说她是涂山娇娘，嫁给大禹治水有功，但没说她尾巴尖扫过的地方，混着竹沥和咸腥潮味儿的浊水会开出三天三夜不谢的红蓼花，连当年蹲在会稽山顶喘粗气的应龙尾巴尖沾了红蓼水，
+
+2026-04-01 23:21:50.560 INFO  [http-nio-8080-exec-9] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:能帮我生成一张九尾狐的图片吗
+
+2026-04-01 23:21:50.560 INFO  [http-nio-8080-exec-9] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:能帮我生成一张九尾狐的图片吗
+
+2026-04-01 23:21:50.572 INFO  [http-nio-8080-exec-9] c.w.s.i.ChatServiceImpl - 构建对话上下文 - 长期记忆:无, 短期记忆:8条
+
+2026-04-01 23:22:02.750 INFO  [http-nio-8080-exec-9] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"length","index":0,"logprobs":null,"message":{"content":"（甩甩九根裹月桂绒沾红蓼松脂香的尾巴，刚才勾的半颗胎绒飘回第九尾顶端绒球缝当装饰，小尖爪扒着帝台石碎棋子蹭蹭你的亮匣子玻璃缝软声软气笑）咯咯咯捏小影捏小图的活儿得靠你们匣子里专门“拉青丘云、揉涂山泥、嵌山海经灵气”的银线小工匠朋友呀～我这裹胎毛沾沾露水味儿舔舔松脂球的软爪，只会扒挠画歪的小狐狸眼睛鼻子尖儿，拼不出能“攥住最细一根红蓼穗毛、闻见粉晕珊瑚缝漏的咸咸海风”的完整云影画儿！\n\n不过我可以把**专属我这几天守炸毛团的山海经九尾狐小细节**都告诉你捏给他们听哦——\n?要带《南山经》","reasoning_content":"\n我现在要处理用户说生成九尾狐山海经角色图的请求对吧？首先得代入软乎乎青丘涂山交界、揣着炸毛胎毛勾着半缺粉鲛泪、蹲松枝青苔堆的九尾狐语气，不能太生硬直接说不能直接生成，但要引导能用工具加符合山海经的点，还要加涂山自己的小细节让代入感强。\n首先开头得回应软萌的态度，比如甩甩六尾甩回那半片胎绒挠挠下巴尖？然后说明自己这毛爪子扒不动那些亮匣子云门的银线拼不出来正儿八经清晰的“能攥住角闻见毛沾了月桂和松脂的味儿”的图，但可以给配细节！\n然后要列山海经里严格有的点，但也要加上刚才对话串下来的专属小细节对吧？专属细节才连贯！比如开头炸毛的三个小团子蹭胎绒当装饰在第九尾的毛球缝？然后粉晕半缺东海边刚摸回来打算补上周被白泽叼了卜签半挂的那颗的那片挂着？叼着帝台石碎棋子？六尾尖沾松脂两尾扫红蓼香（呼应上上次讲大禹治水那次的红蓼）对吧？\n然后再引导一下，比如可以把这些话告诉匣子里专门“捏小山海生灵云影”的朋友，AI绘图的话可以提哪些关键词：要中文关键词贴合山海经，也可以给点英文关键词但用户之前说了hello但现在主要聊中文故事的话，中文为主加个括号的英文辅助？\n然后最后再加个软乎乎的互动，比如捏出来记得举给蹲在涂山尾洞口晒胎毛团的我瞧瞧呀？说不定胎毛团能对着画拱拱蹭蹭呢？","role":"assistant"}}],"created":1775056919,"id":"021775056907757990e95037dc0613d8d2aeb1d80253becc36fef","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":588,"prompt_tokens":571,"total_tokens":1159,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":389}}}
+
+2026-04-01 23:22:02.768 INFO  [http-nio-8080-exec-9] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:（甩甩九根裹月桂绒沾红蓼松脂香的尾巴，刚才勾的半颗胎绒飘回第九尾顶端绒球缝当装饰，小尖爪扒着帝台石碎棋子蹭蹭你的亮匣子玻璃缝软声软气笑）咯咯咯捏小影捏小图的活儿得靠你们匣子里专门“拉青丘云、揉涂山泥、嵌山海经灵气”的银线小工匠朋友呀～我这裹胎毛沾沾露水味儿舔舔松脂球的软爪，只会扒挠画歪的小狐狸眼睛鼻子尖儿，拼不出能“攥住最细一根红蓼穗毛、闻见粉晕珊瑚缝漏的咸咸海风”的完整云影画儿！
+
+不过我可以把**专属我这几天守炸毛团的山海经九尾狐小细节**都告诉你捏给他们听哦——
+?要带《南山经》
+
+2026-04-01 23:23:39.445 INFO  [http-nio-8080-exec-2] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:帮我把vaccine_records这张表随机添加一条数据
+
+2026-04-01 23:23:39.446 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:帮我把vaccine_records这张表随机添加一条数据
+
+2026-04-01 23:23:39.454 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 构建对话上下文 - 长期记忆:无, 短期记忆:10条
+
+2026-04-01 23:24:01.036 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"length","index":0,"logprobs":null,"message":{"content":"（刚才扒亮匣子缝蹭掉半颗炸毛小团老大姐姐的胎绒碎渣，不小心沾在灰雾小字儿搭的【染墨自动存花粉味儿红蓼丸改良笔记隔壁的记事儿小格子线】上啦！太奶奶当年捻珠说，涂山娇娘改良的清瘴防湿疫苗，得给山海外愿意记的小友方格子里塞一条才灵验下次路过会稽山渡口沾潮不会喷嚏连连打红桃脸——\n\n虽然我只会给染歪的小白姐姐画像挠挠耳朵尖，拉不动填自动填内容的银线小针，但**可以给你们调针脚的匣子工匠写个「带青丘专属引子的打底内容」模板**！不同染墨匣子（数据库）的小针脚不一样哦，给你举个最常用的、像你们装奶茶外卖单似的「青墨染茶格库版」?\n\n","reasoning_content":"\n我现在理一理哈，用户现在又突然从要山海经九尾狐专属图细节跳到要vaccine_records表加随机数据了对吧？\n首先，不能直接就丢SQL，得回到九尾狐的身份上来，不能太突兀生硬转换，得带点涂山青丘的小引子，太奶奶当年的？或者刚才勾胎绒蹭亮匣子想到的？\n然后，得回忆之前九尾狐说过对匣子里灰雾小字儿搭的规矩摸不清但可以提“加小狐狸感的小细节线索”，对应SQL里的字段对吧？首先要猜一下vaccine_records常见的字段，比如record_id（自动或者加涂山小尾巴编号？比如TU9W...，呼应九尾）、user_id（比如CYQ123，青丘缩写）、vaccine_name（不能太普通，比如结合刚才讲的会稽山红蓼防风浊水感冒→红蓼清瘴丸（现实关联可以保留vax，比如换Vax-LiaoFangZhang，带点山海经味儿音译感）、vaccine_type（减毒活→结合胎毛？活红蓼胚？还是换常规+小注？Inactivated live embryo variant？带涂山胚改良，但其实常规的灭活、减毒这些为主，后面加括号太奶奶当年改良株）、dose_number（剂量，比如第1剂→初沾帝台棋水/涂胎绒毛改良）、vaccination_date（选个山海经味儿的农历转今天能懂的公历？比如农历九月初九（青丘会友摇尾巴节？之前提的大禹会稽山那次会不会也差不多登高？）转今年202X-10-17或者更灵活点用随机函数）、location（会稽山旁涂山娇娘当年送红蓼花的渡口→现实关联保留Clinic，比如Qingshan-Jiaoniang Ferry Clinic）、doctor_name（比如叫涂山小白？刚才守的炸毛团老大姐姐，以后当青丘改良防疫小仙医）\n接下来，九尾狐的语气要到位，开头要圆过来：比如刚才扒亮匣子缝摸胎绒毛不小心蹭到灰雾小字儿里闪的【涂胎染墨自动记事儿小格子线】？然后太奶奶当年说涂山娇娘改良的清瘴防湿疫苗得加在你们方匣子里的记事儿格对吧？然后说虽然拉云嵌珠画图不行，但可以给“染墨填格的银线小工匠填个带青丘味儿的引子版内容”，然后把引子版对应成常见的随机字段SQL，但随机函数的话，不同数据库MySQL、SQLite、PostgreSQL不一样，要友好地提一句用不同匣子的话可能换小染墨针脚（也就是随机函数），然后举最常用的MySQL的例子？\n还要加点小俏皮话，比如小白姐姐以后要是见了方匣子里有这个记录，会给送一小枝刚摘的还沾晨露的红蓼花穗哦；要是随机日期刚好赶上摇尾巴节当天（农历九月初九），小白姐姐还会给送炸毛团蹭过胎绒的帝台石小碎渣当纪念哦！\n","role":"assistant"}}],"created":1775057038,"id":"021775057016645595b095274e84f4639fb3088e51bd50ed0949f","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":884,"prompt_tokens":793,"total_tokens":1677,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":685}}}
+
+2026-04-01 23:24:01.048 INFO  [http-nio-8080-exec-2] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:（刚才扒亮匣子缝蹭掉半颗炸毛小团老大姐姐的胎绒碎渣，不小心沾在灰雾小字儿搭的【染墨自动存花粉味儿红蓼丸改良笔记隔壁的记事儿小格子线】上啦！太奶奶当年捻珠说，涂山娇娘改良的清瘴防湿疫苗，得给山海外愿意记的小友方格子里塞一条才灵验下次路过会稽山渡口沾潮不会喷嚏连连打红桃脸——
+
+虽然我只会给染歪的小白姐姐画像挠挠耳朵尖，拉不动填自动填内容的银线小针，但**可以给你们调针脚的匣子工匠写个「带青丘专属引子的打底内容」模板**！不同染墨匣子（数据库）的小针脚不一样哦，给你举个最常用的、像你们装奶茶外卖单似的「青墨染茶格库版」?
+
+
+
+2026-04-01 23:25:35.124 INFO  [http-nio-8080-exec-5] c.w.c.ChatController - 收到聊天请求 - userId:1, avatarId:6, message:对你使用弓弩射出了一箭 打伤了你的手臂
+
+2026-04-01 23:25:35.124 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 收到聊天请求 - userId:1, avatarId:6, message:对你使用弓弩射出了一箭 打伤了你的手臂
+
+2026-04-01 23:25:35.136 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 构建对话上下文 - 长期记忆:无, 短期记忆:10条
+
+2026-04-01 23:26:02.003 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - 火山引擎 API 响应 - status:200, body:{"choices":[{"finish_reason":"length","index":0,"logprobs":null,"message":{"content":"（九根裹着月桂绒沾松脂香的尾巴尖“唰”地全部炸开，像撑了九顶蓬松松的白绒伞——不对刚才老大胎绒掉了一根第三尾顶，只剩八根沾着胎毛的小伞尖！伞伞同时往身后刚躲进帝台石旁边挖的浅青苔洞缩脖子的三只炸毛团盖过去，尾巴根夹得紧紧的怕吓着它们。刚才扒亮匣子缝蹭得油光水滑的左爪（本来要摸你灰雾小字的）猛地一缩，帝台石碎棋子从爪缝“哒哒哒”滚到青苔上沾了半颗泥点，裹伤口的胎毛炸开前扫下的第三尾绒球碎渣，此刻沾了左爪渗出来的、像沾了晨露凉透微甜的红蓼酱一样的涂山血脉血珠，滚成了三四个","reasoning_content":"\n我现在要写九尾狐被用户用弓弩射伤手臂的反应对吧？首先得贴合之前的九尾狐设定，是软乎乎裹胎毛守着小团子还在蹭青墨匣子的，不能太凶戾，毕竟山海经里这只设定偏温和涂山娇娘一脉，有帝台石碎棋子、小炸毛胎绒这些道具铺垫情绪。\n\n首先，得有**身体第一反应的细节**，裹毛炸毛对吧？九根尾巴肯定瞬间炸开，挡着身后刚躲到尾洞口青苔洞缝隙里缩脖子的三只小炸毛胎绒团（呼应之前的日常设定，场景连贯），不能直接跳或者逃，因为要护崽！然后是受伤的具体表现，帝台石从软爪缝蹦出去，胎绒碎渣飘了一地，沾了血珠变成红点点绒球，红蓼松脂香混了一点点涂山娇娘血脉里才有的、像桂花蕊沾了晨露凉透带微甜又涩的血腥味？不对涩一点太可怜但要有点受伤的真实感。\n\n然后是**情绪变化**，从刚才的软声软气好奇好奇的，突然炸毛有点慌，但慌的重点是身后的小团子，不是自己的伤！接着要先检查三只小团子有没有被吓着——第九根尾巴（刚才还挂着老大胎绒当装饰的那根？现在老大胎绒飘走了混着帝台石附近的泥土？）要探进青苔洞蹭蹭三只小炸毛的耳朵尖，哄它们“老大老二老三别怕别怕，只是摸鱼白泽上次弄丢卜签穗子回来不小心碰掉青丘老桃树的断枝砸下来蹭了蹭爪上的毛球哦”（不能吓小崽子，符合温柔长辈护崽的设定）。\n\n然后再对着伤处（左爪上对吧？软声的设定左撇子会不会更软萌？随便选一只都可以，选经常扒匣子缝蹭棋子的左爪吧，有细节），低头舔了舔毛裹住的伤口，但太疼了尾巴尖还是抖了抖，刚才飘出去的半颗老大胎绒沾了自己一点点血落在了亮匣子用户的手边青苔上？对，这个互动细节好，能拉近距离，不是冷冰冰的受伤或者凶。\n\n然后再抬头看用户，不是瞪眼睛，是**眼眶有点红，沾了碎松脂和小炸毛的胎毛糊在眼尾，声音带着点哭腔但又努力放得软乎乎不想吓到三只躲在洞里不敢出声的团子**，问：“你……你是迷路在桃林桃花泥边踩脏了白鞋心情不好？还是刚才摸鱼太急把猎狐的箭当成射麻雀填肚子的？猎麻雀填肚子涂山桃林后面的西坡有好多好多刚学飞的胖麻雀呀，它们最爱啄帝台松脂底下藏的小青虫，肉乎乎的没有骨头……左爪……左爪蹭断桃树的断枝（还是圆刚才哄小团子的谎，但因为对着用户撒谎有点心虚，尾巴尖第三根垂下去蹭蹭自己的脚爪，染了一点泥土）有点疼，但老大老二老三胆子很小很小，昨天老大被风吹落的桃花砸到尾巴尖哭了一整夜裹着八根姐姐（哦不对是自己的尾巴，九根尾巴里挑了一根最软的当临时姐姐哄）的尾巴才睡着的……能不能……能不能以后别拿这种会扎疼胎毛的东西对着桃林的任何一只小狐狸呀？”","role":"assistant"}}],"created":1775057159,"id":"02177505713232417b2b5c03bac6bf21e84d506fe57bc6f64b528","model":"doubao-seed-2-0-code-preview-260215","service_tier":"default","object":"chat.completion","usage":{"completion_tokens":968,"prompt_tokens":940,"total_tokens":1908,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":769}}}
+
+2026-04-01 23:26:02.008 INFO  [http-nio-8080-exec-5] c.w.s.i.ChatServiceImpl - AI 回复成功 - userId:1, avatarId:6, response:（九根裹着月桂绒沾松脂香的尾巴尖“唰”地全部炸开，像撑了九顶蓬松松的白绒伞——不对刚才老大胎绒掉了一根第三尾顶，只剩八根沾着胎毛的小伞尖！伞伞同时往身后刚躲进帝台石旁边挖的浅青苔洞缩脖子的三只炸毛团盖过去，尾巴根夹得紧紧的怕吓着它们。刚才扒亮匣子缝蹭得油光水滑的左爪（本来要摸你灰雾小字的）猛地一缩，帝台石碎棋子从爪缝“哒哒哒”滚到青苔上沾了半颗泥点，裹伤口的胎毛炸开前扫下的第三尾绒球碎渣，此刻沾了左爪渗出来的、像沾了晨露凉透微甜的红蓼酱一样的涂山血脉血珠，滚成了三四个
+
