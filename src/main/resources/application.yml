@@ -3,8 +3,23 @@ server:
   port: 8080
   servlet:
     multipart:
-      max-file-size: 10MB
-      max-request-size: 10MB
+      max-file-size: 100MB
+      max-request-size: 100MB
+      enabled: true
+
+# 日志配置
+logging:
+  config: classpath:logback-spring.xml
+  level:
+    # 关闭 Hibernate SQL 日志
+    org.hibernate.SQL: OFF
+    # 关闭 Hibernate 详细日志
+    org.hibernate.type.descriptor.sql.BasicBinder: OFF
+    org.hibernate.type.descriptor.sql.BasicExtractor: OFF
+    # JPA 相关设置为 WARN（只显示警告）
+    org.springframework.data.jpa: WARN
+    # 你的应用包保持 DEBUG
+    com.wuyingleyue: DEBUG
 
 # 数据库配置
 spring:
@@ -26,3 +41,10 @@ spring:
 app:
   upload:
     path: D:/wuyingleyue_uploads/
+  
+  # 火山引擎配置
+  volcano:
+    api-key: ${VOLCANO_API_KEY:7903bc10-d59f-44bc-95ae-4bb37f97a1ad}
+    api-url: https://ark.cn-beijing.volces.com/api/v3/chat/completions
+    model: doubao-seed-2-0-code-preview-260215
+    max-context-size: 10  # 短期记忆保留最近 10 条对话
